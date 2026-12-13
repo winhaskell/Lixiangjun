@@ -453,40 +453,44 @@ body {
   color: var(--ink-muted);
 }
 
-/* 6. 底部署名 */
+
+/* 6. 底部署名（桃花宣纸淡粉配色） */
 .footer {
-  background: #2b2826;
-  color: #d8d0c5;
+  background: #fceced;              /* 温润桃花淡粉底色 */
+  color: #5c4f4b;                   /* 暖墨深灰文字，清晰耐看 */
   text-align: center;
   padding: 40px 20px;
   font-size: 14px;
+  border-top: 1px solid #f5d0d3;    /* 顶部加一条浅粉分割线更有层次 */
 }
 
 .footer .quote {
   font-size: 1.05rem;
   letter-spacing: 3px;
-  color: #f2ece1;
+  color: var(--cinnabar);           /* 诗句使用桃花朱砂红呼应主题 */
+  font-weight: 600;
   margin-bottom: 10px;
 }
 
 .footer .copyright {
   font-size: 12px;
-  color: #9e958b;
+  color: #8c7b77;
   margin-bottom: 8px;
 }
 
 .footer .designer a {
-  color: #e67e7c;
+  color: var(--cinnabar);
   text-decoration: none;
   font-weight: bold;
-  border-bottom: 1px solid #e67e7c;
+  border-bottom: 1px solid var(--cinnabar);
   padding-bottom: 2px;
+  transition: opacity 0.3s;
 }
 
 .footer .designer a:hover {
-  color: var(--white);
-  border-bottom-color: var(--white);
+  opacity: 0.75;
 }
+
 
 /* 手机端适配 */
 @media (max-width: 768px) {
