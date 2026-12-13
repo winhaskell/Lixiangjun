@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>李香君故居（媚香楼） | 南京秦淮河畔明清河房文化陈列馆</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 1. 顶部新中式导航栏 -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo">
+        <span class="seal">媚香楼</span>
+        <div class="logo-text">
+          <strong>李香君故居</strong>
+          <small>LI XIANGJUN FORMER RESIDENCE</small>
+        </div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">首页画卷</a>
+        <a href="#history">香君与桃花扇</a>
+        <a href="#architecture">三进两院格局</a>
+        <a href="#visit">参观攻略</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+  <!-- 2. 首屏古典画卷轮播（无厚重遮罩，保留原图韵味） -->
+  <section id="home" class="hero">
+    <div class="slides">
+      <div class="slide active" style="background-image: url('images/hero1.jpg');">
+        <div class="slide-overlay">
+          <div class="hero-content">
+            <span class="subtitle-tag">秦淮八艳 · 南京市文物保护单位</span>
+            <h1>十里秦淮灯火夜，一柄桃花扇底风</h1>
+            <p>坐落于南京夫子庙来燕桥南端，明清两层砖木结构河房建筑，见证一代名伶的绝代风华与民族气节。</p>
+            <div class="hero-btns">
+              <a href="#architecture" class="btn-primary">漫游媚香楼</a>
+              <a href="#visit" class="btn-outline">游览指南</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('images/hero2.jpg');">
+        <div class="slide-overlay">
+          <div class="hero-content">
+            <span class="subtitle-tag">江南河厅河房典范</span>
+            <h1>青砖小瓦马头墙，回廊挂落花格窗</h1>
+            <p>三进两院式典型江南民居，面临繁华街市，背依碧波秦淮，私家古水门直通河畔。</p>
+            <div class="hero-btns">
+              <a href="#history" class="btn-primary">品读《桃花扇》</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('images/hero3.jpg');">
+        <div class="slide-overlay">
+          <div class="hero-content">
+            <span class="subtitle-tag">书法 · 绘画 · 楹联 · 篆刻</span>
+            <h1>芳心汗竹难埋，千古金陵绝景</h1>
+            <p>馆内珍藏历代文人墨宝手迹、茶文化与扇文化展陈，还原明末清初金陵雅集盛景。</p>
+            <div class="hero-btns">
+              <a href="#visit" class="btn-primary">预约参观信息</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="arrow prev" onclick="moveSlide(-1)">❮</button>
+    <button class="arrow next" onclick="moveSlide(1)">❯</button>
+    <div class="dots">
+      <span class="dot active" onclick="setSlide(0)"></span>
+      <span class="dot" onclick="setSlide(1)"></span>
+      <span class="dot" onclick="setSlide(2)"></span>
+    </div>
+  </section>
+
+  <!-- 3. 人物生平与《桃花扇》典故 -->
+  <section id="history" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="en-title">LEGEND & HISTORY</span>
+        <h2>李香君与《桃花扇》传奇</h2>
+        <div class="divider"><span>❖</span></div>
+      </div>
+
+      <div class="history-grid">
+        <div class="history-card">
+          <h3>🎭 秦淮名伶 · 号“香扇坠”</h3>
+          <p>李香君（1624年—1653年），原姓吴，苏州人，自幼随养母李贞丽居于南京秣陵教坊，八岁起习昆曲，歌喉清婉，身材娇小玲珑，时人美称“香扇坠”，与柳如是、董小宛、陈圆圆等并称“秦淮八艳”。</p>
+        </div>
+        <div class="history-card">
+          <h3>🪭 却奁明志 · 血溅诗扇</h3>
+          <p>明末复社名士侯方域与香君相知相恋，权奸阮大铖欲以重金妆奁拉拢侯方域，香君毅然“却奁”退回金银。后阮大铖强逼香君改嫁，香君撞柱以死明志，鲜血溅于定情白绢宫扇之上，画家杨龙友顺势点染成桃花，成就千古名剧《桃花扇》。</p>
+        </div>
+        <div class="history-card">
+          <h3>📜 文脉留芳 · 媚香楼存</h3>
+          <p>清代剧作家孔尚任历时十余载三易其稿写成《桃花扇》，使“媚香楼”名扬海内外。如今故居内完整陈列历代名家题写的楹联、书法、石刻砖雕与场景复原，诉说着“位卑未敢忘忧国”的铮铮风骨。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 三进两院建筑格局（互动标签切换） -->
+  <section id="architecture" class="section bg-ink">
+    <div class="container">
+      <div class="section-header">
+        <span class="en-title">ARCHITECTURE</span>
+        <h2>三进两院 · 建筑与展厅导览</h2>
+        <p class="section-desc">全宅占地700余平方米，两层砖木结构，点击下方按钮探索各进院落风貌</p>
+      </div>
+
+      <div class="arch-tabs">
+        <button class="arch-btn active" onclick="showHall('hall1', this)">第一进 · 轿厅与资料厅</button>
+        <button class="arch-btn" onclick="showHall('hall2', this)">第二进 · 媚香楼（闺房与花楼）</button>
+        <button class="arch-btn" onclick="showHall('hall3', this)">第三进 · 河厅与古水门</button>
+      </div>
+
+      <div class="arch-display">
+        <div id="hall1" class="hall-panel active">
+          <div class="hall-info">
+            <span class="hall-badge">第一进院落</span>
+            <h3>轿厅 · 资料陈列厅</h3>
+            <p>昔日宾客落轿之处，正中悬挂李香君汉白玉半身塑像与清雅楹联。两侧展厅系统梳理《桃花扇》历史背景、秦淮八艳文化脉络及历代名家赞颂李香君民族气节的书法篆刻真迹。</p>
+            <ul>
+              <li><strong>看点一：</strong>《桃花扇》古籍版本与戏曲脸谱、折扇文创展陈</li>
+              <li><strong>看点二：</strong>江南传统砖雕门楼与天井园林假山小景</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="hall2" class="hall-panel">
+          <div class="hall-info">
+            <span class="hall-badge">核心主楼 · 第二进</span>
+            <h3>媚香楼 · 闺房与琴棋书画厅</h3>
+            <p>跨过第二进天井便登临二层主楼“媚香楼”。楼上完整复原了李香君当年的卧室、红木梳妆台、古琴案几及会客花厅，朱红花格窗棂推开即可俯瞰庭院幽景。</p>
+            <ul>
+              <li><strong>看点一：</strong>明清闺阁实景复原（拔步床、铜镜梳妆台、琵琶古琴）</li>
+              <li><strong>看点二：</strong>“血溅桃花扇”历史场景艺术壁画与挂灯</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="hall3" class="hall-panel">
+          <div class="hall-info">
+            <span class="hall-badge">临水绝景 · 第三进</span>
+            <h3>河厅 · 秦淮古水门（内码头）</h3>
+            <p>第三进紧依十里秦淮河，是典型明清“河厅河房”的灵魂所在。河厅设有茶文化雅座，推窗可见画舫凌波；底层更保留着秦淮河特有的“古水门”石板阶梯，昔日可由此直接登舟夜游。</p>
+            <ul>
+              <li><strong>看点一：</strong>珍稀明清私人水门（内码头）石阶建筑遗存</li>
+              <li><strong>看点二：</strong>临河美人靠木栏，尽览来燕桥与秦淮桨声灯影</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 实用参观攻略（基于最新公开信息） -->
+  <section id="visit" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="en-title">VISITOR GUIDE</span>
+        <h2>参观指南与交通贴士</h2>
+        <div class="divider"><span>❖</span></div>
+      </div>
+
+      <div class="visit-grid">
+        <div class="visit-item">
+          <span class="visit-icon">📍</span>
+          <h4>故居地址</h4>
+          <p>江苏省南京市秦淮区夫子庙钞库街38号（来燕桥南端，近大石坝街）</p>
+        </div>
+        <div class="visit-item">
+          <span class="visit-icon">🕘</span>
+          <h4>开放时间</h4>
+          <p>全年 09:00 – 22:00（21:00 停止入场；建议傍晚华灯初上时游览最佳）</p>
+        </div>
+        <div class="visit-item">
+          <span class="visit-icon">🎫</span>
+          <h4>门票参考</h4>
+          <p>成人票约 10 元/人次（具体优惠及联票政策以现场及“南京夫子庙”官方公告为准）</p>
+        </div>
+        <div class="visit-item">
+          <span class="visit-icon">🚇</span>
+          <h4>交通路线</h4>
+          <p>地铁 3 号线至“夫子庙站”或地铁 1 号线至“三山街站”，步行约 8 分钟即达</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 底部版权与设计者署名 -->
+  <footer class="footer">
+    <div class="container">
+      <p class="quote">“桃花薄命扇多情，千古秦淮留芳名”</p>
+      <p class="copyright">南京 · 李香君故居文化展示网站（非官方公益文化设计）</p>
+      <p class="designer">
+        设计者：<a href="http://chenmujun.cn" target="_blank" rel="noopener noreferrer">Alan Chen</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
